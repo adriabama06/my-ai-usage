@@ -1,0 +1,12 @@
+# my-ai-usage
+Este repositorio es exclusivo para explicar como uso yo la IA, aqui marcare que codigos han sido hechos con IA y cuales no, los que no salgan aqui es porque estan 100% hechos a mano.
+
+Por ahora no he llegado a vibecodear algo sin revisar el codigo, pero para evitar escribir tanto en cada codigo pondre algunos terminos como base para hacer que sea mas facil y rapido explicar cada caso.
+
+- FVC (FULLVIBECODED): 100% Generado con IA con 0 revision mia.
+- VC (Vibe Coded): He usado IA para hacer la gran mayoria del codigo, pero he intervenido en alguna parte.
+- PVC (Post Vibe Coded): He escrito la base del codigo a mano y he puesto las estructuras para que la IA acabe lo que yo he escrito o las funciones que quedan por escribir.
+- AUTO (Auto Complete): No lo he usado desde hace mucho tiempo, pero seria que he escrito codigo junto con la ayuda del autocompletado, creo que ya nadie lo usa, pero incluyo esta "etiqueta".
+- SVC (Small Vibe Coded): Yo he hecho todo el codigo y solo he usado puntualmente la IA para resolver algun problema o hacer algun cambio pequeño.
+
+Nota: Obiamente este repositorio tiene 0% uso de IA y esta 100% hecho a mano, a no ser que conteis que usar un traductor es trampas.
